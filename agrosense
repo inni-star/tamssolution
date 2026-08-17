@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>AgroSense Dynamic - Smart & Sustainable Farming Solutions</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #1b5e20;
+      color: white;
+      text-align: center;
+      padding: 35px 20px;
+    }
+
+    header h1 {
+      font-size: 38px;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 18px;
+    }
+
+    nav {
+      background: #333;
+      text-align: center;
+      padding: 12px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #81c784;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 30px 20px;
+    }
+
+    .intro {
+      text-align: center;
+      margin-bottom: 35px;
+    }
+
+    .intro h2 {
+      color: #1b5e20;
+      margin-bottom: 10px;
+    }
+
+    .solution {
+      background: white;
+      border-radius: 12px;
+      padding: 30px;
+      margin-bottom: 30px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.12);
+    }
+
+    .solution h2 {
+      color: #1b5e20;
+      margin-bottom: 15px;
+      font-size: 28px;
+    }
+
+    .solution p {
+      margin-bottom: 12px;
+      font-size: 17px;
+    }
+
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 30px;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 28px;
+      }
+
+      nav a {
+        display: block;
+        margin: 8px;
+      }
+
+      .solution {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>AgroSense Dynamic</h1>
+    <p>Smart & Sustainable Farming Solutions</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#peacock">Peacock Deterrent</a>
+    <a href="#theft">Anti-Theft Protection</a>
+    <a href="#snake">Snake Deterrent</a>
+  </nav>
+
+  <div class="container">
+
+    <section class="intro" id="about">
+      <h2>Our Smart Farming Solutions</h2>
+      <p>
+        AgroSense Dynamic develops smart and sustainable technologies
+        to help protect agricultural fields and improve farm safety.
+      </p>
+    </section>
+
+    <!-- Peacock Deterrent System -->
+    <section class="solution" id="peacock">
+      <h2>🦚 Peacock Deterrent System</h2>
+
+      <p>
+        The Peacock Deterrent System is designed to protect crops from
+        peacocks without harming them.
+      </p>
+
+      <p>
+        When the system detects a peacock approaching the protected area,
+        it activates a sprinkler to safely discourage the bird from
+        entering the field.
+      </p>
+    </section>
+
+    <!-- Anti-Theft Motor Room Protection -->
+    <section class="solution" id="theft">
+      <h2>🚨 Anti-Theft Motor Room Protection</h2>
+
+      <p>
+        The Anti-Theft Motor Room Protection System helps protect
+        agricultural motor rooms from unauthorized entry.
+      </p>
+
+      <p>
+        A PIR sensor detects human movement inside the protected area.
+        When movement is detected, the system activates a buzzer to
+        alert the farmer.
+      </p>
+    </section>
+
+    <!-- Snake Deterrent System -->
+    <section class="solution" id="snake">
+      <h2>🐍 Snake Deterrent System</h2>
+
+      <p>
+        The Snake Deterrent System is designed to discourage snakes
+        from entering agricultural fields and protected areas using
+        IR sensing and ground vibrations.
+      </p>
+
+      <p>
+        When the IR sensor detects a snake, the microcontroller
+        activates a vibration motor. The motor produces vibrations
+        that travel through the ground, helping deter snakes from
+        approaching the protected area.
+      </p>
+    </section>
+
+  </div>
+
+  <footer>
+    <p>© 2026 AgroSense Dynamic | Smart Technology for Sustainable Farming</p>
+  </footer>
+
+</body>
+</html>
